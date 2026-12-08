@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">I'm Rob, a junior full-stack developer from Rome, Italy. 🇮🇹  <br>I love exploring new technologies, learning from real-world projects, and building solutions that make a difference.</p>
+<p align="left">I'm Rob, a full-stack developer from Rome, Italy. 🇮🇹  <br>I love exploring new technologies, learning from real-world projects, and building solutions that make a difference.</p>
 
 ###
 
